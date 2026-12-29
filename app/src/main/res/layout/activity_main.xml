@@ -1,17 +1,119 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
-    xmlns:tools="http://schemas.android.com/tools"
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    tools:context=".MainActivity">
+    android:orientation="vertical"
+    android:background="#F5F3FF">
+
     <TextView
-        android:layout_width="wrap_content"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Hello World!"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent" />
-</androidx.constraintlayout.widget.ConstraintLayout>
+        android:layout_margin="16dp"
+        android:text="@string/profile_title"
+        android:textColor="#5546C8"
+        android:textSize="26sp"
+        android:textStyle="bold" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="16dp"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:background="@drawable/profile_card">
+
+        <ImageView
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:layout_gravity="center_horizontal"
+            android:src="@drawable/profile_avatar"
+            android:contentDescription="@string/avatar" />
+
+        <TextView
+            style="@style/ProfileLabel"
+            android:layout_marginTop="24dp"
+            android:text="@string/full_name_label" />
+
+        <TextView
+            style="@style/ProfileValue"
+            android:text="@string/full_name" />
+
+        <TextView
+            style="@style/ProfileLabel"
+            android:layout_marginTop="16dp"
+            android:text="@string/group_label" />
+
+        <TextView
+            style="@style/ProfileValue"
+            android:text="@string/group_name" />
+
+        <TextView
+            style="@style/ProfileLabel"
+            android:layout_marginTop="16dp"
+            android:text="@string/specialty_label" />
+
+        <TextView
+            style="@style/ProfileValue"
+            android:text="@string/specialty" />
+
+        <Button
+            android:id="@+id/showContacts"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="16dp"
+            android:backgroundTint="#5546C8"
+            android:text="@string/show_contacts"
+            android:textColor="#FFFFFF"
+            android:textAllCaps="false" />
+    </LinearLayout>
+
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="80dp"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:background="#FFFFFF">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <ImageView
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/profile_icon"
+                android:tint="#5546C8"
+                android:contentDescription="@string/profile_tab" />
+
+            <TextView
+                style="@style/ProfileValue" android:gravity="center" android:textSize="12sp" android:text="@string/profile_tab" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <ImageView
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/info_icon"
+                android:tint="#5546C8"
+                android:contentDescription="@string/info_tab" />
+
+            <TextView
+                style="@style/ProfileValue" android:gravity="center" android:textSize="12sp" android:text="@string/info_tab" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

@@ -1,3 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">My Application</string>
+    <string name="app_name">Профиль студента</string>
+    <string name="profile_title">Профиль студента</string>
+    <string name="avatar">Аватар студента</string>
+
+    <string name="full_name_label">ФИО</string>
+    <string name="full_name">Иванова Виктория Викторовна</string>
+
+    <string name="group_label">Группа</string>
+    <string name="group_name">3.2.ИСИП-1</string>
+
+    <string name="specialty_label">Специальность</string>
+    <string name="specialty">09.02.07 Информационные системы и программирование</string>
+
+    <string name="show_contacts">Показать контакты</string>
+    <string name="profile_tab">Профиль</string>
+    <string name="info_tab">Информация</string>
 </resources>
